@@ -24,6 +24,6 @@
   "devDependencies": {
     "@biomejs/biome": "1.9.4",
     "husky": "^9.1.7",
-    "leasot": "^14.4.0"
+    "leasot": "^15.0.0"
   }
 }
